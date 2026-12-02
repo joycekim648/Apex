@@ -1,0 +1,321 @@
+
+/* General styling */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background-color: #0b1930;
+    color: #ffffff;
+    line-height: 1.6;
+}
+
+/* Main container */
+.wrap {
+    width: 90%;
+    max-width: 1100px;
+    margin: auto;
+}
+
+/* Header */
+.top {
+    background-color: #0b1930;
+    padding: 25px 0 60px;
+}
+
+.bar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding-bottom: 35px;
+    border-bottom: 1px solid #263750;
+}
+
+.logo {
+    color: white;
+    font-size: 23px;
+    font-weight: bold;
+    text-decoration: none;
+}
+
+.logo i {
+    display: inline-block;
+    width: 9px;
+    height: 9px;
+    background-color: #4da3ff;
+    border-radius: 50%;
+    margin-right: 8px;
+}
+
+.tel {
+    color: #ffffff;
+    text-decoration: none;
+    font-size: 14px;
+}
+
+.tel:hover {
+    color: #4da3ff;
+}
+
+/* Hero section */
+.hero {
+    display: grid;
+    grid-template-columns: 1.2fr 0.8fr;
+    gap: 50px;
+    align-items: center;
+    padding-top: 65px;
+}
+
+.hero h1 {
+    font-size: 48px;
+    line-height: 1.2;
+    margin-bottom: 20px;
+    max-width: 500px;
+}
+
+.lead {
+    color: #c0ccdc;
+    font-size: 17px;
+    max-width: 450px;
+    margin-bottom: 25px;
+}
+
+.trust {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 25px;
+    list-style: none;
+    color: #d2dbea;
+    font-size: 14px;
+}
+
+/* Booking form */
+.book {
+    background-color: #ffffff;
+    color: #14233b;
+    padding: 28px;
+    border-radius: 8px;
+}
+
+.book h2 {
+    font-size: 24px;
+    margin-bottom: 20px;
+}
+
+.book label {
+    display: block;
+    font-size: 14px;
+    font-weight: bold;
+    margin-bottom: 14px;
+}
+
+.book input,
+.book select {
+    display: block;
+    width: 100%;
+    padding: 12px;
+    margin-top: 6px;
+    border: 1px solid #d5dce5;
+    border-radius: 5px;
+    font-size: 14px;
+    background-color: #ffffff;
+    color: #14233b;
+}
+
+.book input:focus,
+.book select:focus {
+    outline: none;
+    border-color: #2878d0;
+}
+
+.err {
+    color: #d62828;
+    font-size: 13px;
+    margin-bottom: 10px;
+}
+
+/* Buttons */
+.btn {
+    display: inline-block;
+    background-color: #1769aa;
+    color: #ffffff;
+    padding: 13px 20px;
+    border: none;
+    border-radius: 5px;
+    text-decoration: none;
+    font-size: 14px;
+    font-weight: bold;
+    cursor: pointer;
+    transition: background-color 0.2s ease;
+}
+
+.btn:hover {
+    background-color: #10558c;
+}
+
+.book .btn {
+    width: 100%;
+    text-align: center;
+}
+
+.note {
+    font-size: 12px;
+    color: #68768a;
+    margin-top: 14px;
+    text-align: center;
+}
+
+/* Services section */
+#services {
+    background-color: #10223d;
+    padding: 60px 0;
+}
+
+#services h2,
+.contact h2 {
+    font-size: 29px;
+    margin-bottom: 8px;
+}
+
+.sub {
+    color: #b5c3d6;
+    margin-bottom: 30px;
+}
+
+.services {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 30px;
+    list-style: none;
+}
+
+.services li {
+    display: flex;
+    gap: 15px;
+    align-items: flex-start;
+}
+
+.ico {
+    width: 40px;
+    height: 40px;
+    min-width: 40px;
+    color: #65adf5;
+}
+
+.ico svg {
+    width: 32px;
+    height: 32px;
+}
+
+.services h3 {
+    font-size: 17px;
+    margin-bottom: 8px;
+}
+
+.services p {
+    color: #b5c3d6;
+    font-size: 14px;
+}
+
+/* Contact section */
+.contact {
+    background-color: #0b1930;
+    padding: 55px 0;
+    text-align: center;
+}
+
+.contact p {
+    color: #b5c3d6;
+    margin-bottom: 25px;
+}
+
+.actions {
+    display: flex;
+    justify-content: center;
+    gap: 15px;
+    flex-wrap: wrap;
+}
+
+.btn.alt {
+    background-color: transparent;
+    border: 1px solid #6d87a8;
+    color: #ffffff;
+}
+
+.btn.alt:hover {
+    background-color: #1b304d;
+}
+
+/* Footer */
+footer {
+    background-color: #081426;
+    color: #9baabe;
+    text-align: center;
+    padding: 20px 0;
+    font-size: 13px;
+}
+
+/* Mobile responsiveness */
+@media (max-width: 768px) {
+    .hero {
+        grid-template-columns: 1fr;
+        gap: 35px;
+        padding-top: 40px;
+    }
+
+    .hero h1 {
+        font-size: 36px;
+    }
+
+    .services {
+        grid-template-columns: 1fr;
+        gap: 25px;
+    }
+
+    .bar {
+        padding-bottom: 20px;
+    }
+
+    .book {
+        padding: 22px;
+    }
+
+    #services {
+        padding: 45px 0;
+    }
+}
+
+@media (max-width: 480px) {
+    .logo {
+        font-size: 19px;
+    }
+
+    .tel {
+        font-size: 12px;
+    }
+
+    .hero h1 {
+        font-size: 32px;
+    }
+
+    .trust {
+        gap: 12px;
+        font-size: 12px;
+    }
+
+    .actions {
+        flex-direction: column;
+    }
+
+    .actions .btn {
+        width: 100%;
+        text-align: center;
+    }
+}
